@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# VS Code Local History
+.history/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Database (recreated by the pipeline)
+*.db
