@@ -1,0 +1,12 @@
+2026-12-17 09:03:36,093 INFO leads: in=259 out=240
+2026-12-17 09:03:36,093 INFO activities: in=963 out=942
+2026-12-17 09:03:36,093 INFO opportunities: in=99 out=99
+2026-12-17 09:03:36,095 INFO orders: in=68 out=66
+2026-12-17 09:03:36,095 INFO tickets: in=82 out=81
+2026-12-17 09:03:36,095 INFO routed=240 rejected=43
+2026-12-17 09:03:40,613 INFO leads: in=259 out=240
+2026-12-17 09:03:40,613 INFO activities: in=963 out=942
+2026-12-17 09:03:40,613 INFO opportunities: in=99 out=99
+2026-12-17 09:03:40,613 INFO orders: in=68 out=66
+2026-12-17 09:03:40,613 INFO tickets: in=82 out=81
+2026-12-17 09:03:40,613 INFO routed=240 rejected=43

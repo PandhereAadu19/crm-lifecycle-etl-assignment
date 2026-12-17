@@ -1,0 +1,21 @@
+lead_id,first_name,last_name,email,phone,company,stage,priority,score,reason
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,Opportunity,P1,97,Large open opportunity
+L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,919843486016,Bright Retail 26,Opportunity,P1,97,Large open opportunity
+L0040,Kabir,Singh,kabir.singh@blue-foods-7.example.com,,Blue Foods 7,Opportunity,P1,94,Large open opportunity
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,6325551606,Nova Works 63,Opportunity,P1,91,Large open opportunity
+L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,9575552625,Nova Mobility 80,Opportunity,P1,88,Large open opportunity
+L0197,Liam,Brown,liam.brown@orbit-health-11.example.com,919833999716,Orbit Health 11,Opportunity,P1,88,Large open opportunity
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,2105558682,Summit Finance 75,Opportunity,P1,87,Large open opportunity
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,7975551067,Nova Mobility 85,Opportunity,P1,74,Large open opportunity
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,9855554813,Nova Logistics 61,SQL,P2,97,Score 97
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,,Cedar Finance 12,SQL,P2,94,Score 94
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,919859469782,Blue Logistics 73,SQL,P2,88,Score 88
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,919822799546,Bright Works 89,SQL,P2,87,Score 87
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,SQL,P2,81,Score 81
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,,Orbit Systems 21,SQL,P2,78,Score 78
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,,Nova Works 94,SQL,P2,77,Score 77
+L0048,Zara,Garcia,zara.garcia@summit-labs-31.example.com,,Summit Labs 31,SQL,P2,72,Score 72
+L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,919828687800,Zen Foods 22,SQL,P2,69,Score 69
+L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,919874174787,Zen Logistics 66,SQL,P2,67,Score 67
+L0211,Dev,Roy,dev.roy@nova-foods-46.example.com,,Nova Foods 46,SQL,P2,65,Score 65
+L0131,Emma,Khan,emma.khan@zen-health-23.example.com,919892510102,Zen Health 23,SQL,P2,61,Score 61
