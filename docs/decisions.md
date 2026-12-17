@@ -16,3 +16,13 @@
 | Blank company, industry, size, owner | Keep as blank or "Unknown" |
 
 Future close dates and contract end dates are expected, so they are kept.
+
+## Trade-offs
+- Full reload on each run: simple and safe for small data, but slow for large data.
+- Rules are written in code: easy to test, but a change needs a developer.
+
+## With more time
+- Incremental loading
+- Rules in a config file
+- Daily stage history
+- Stop the run automatically when quality checks fail
