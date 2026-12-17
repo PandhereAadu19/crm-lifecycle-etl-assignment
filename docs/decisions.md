@@ -5,7 +5,7 @@
 |---|---|
 | 5 blank and 4 invalid emails | Blank them; reject the lead only if it also has no valid phone |
 | 10 repeated emails | Keep the earliest lead and move child records to it |
-| 82 blank phones, 66 are `12345` | Treat `12345` as blank |
+| 82 blank phones and 66 `12345` placeholders | Treat both as blank |
 | Mixed country spellings | Map to one name (IN, india → India) |
 | Mixed status casing | Convert to one casing |
 | Three date formats | Convert to YYYY-MM-DD; slash dates are DD/MM/YYYY |
@@ -19,11 +19,10 @@ Future close dates and contract end dates are expected, so they are kept.
 
 ## Trade-offs
 - Full reload on each run: simple and safe for small data, but slow for large data.
-- Rules are written in code: easy to test, but a change needs a developer.
+- Thresholds are in config; rule order is still in code.
 
 ## With more time
 - Incremental loading
-- Rules in a config file
 - Daily stage history
 - Stop the run automatically when quality checks fail
 

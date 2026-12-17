@@ -16,6 +16,7 @@ python -m pytest -q
 To use another date (PowerShell): `$env:RUN_DATE="2026-12-01"` before running.
 
 ## Structure
+- `config/`: rule values
 - `src/`: extract, transform, rules, load
 - `output/`: team queues, rejects, log, database
 - `sql/`: analytics queries and results
@@ -25,5 +26,7 @@ To use another date (PowerShell): `$env:RUN_DATE="2026-12-01"` before running.
 - Schedule `python main.py` with cron or Task Scheduler and alert on failure.
 - Flag a bad run if an input is empty, row counts change sharply, rejects rise above the usual level or one team's queue suddenly grows.
 
-## Rule changes (proposed, not yet built)
-To move the SQL threshold from 60 to 70, keep rules in a versioned config file and save a daily snapshot with the run date and rule version. New rules apply to new snapshots only, so history is not rewritten.
+## Rule changes
+Rule values are in `config/rules.json`. Change a value (for example, `sql_score` from 60 to 70), raise `version` and rerun. Each routed lead records the version.
+
+Proposed, not yet built: save a daily snapshot, so new rules apply only to new snapshots and history is not rewritten.

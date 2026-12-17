@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "points": {
+    "demo_request": 30,
+    "meeting": 20,
+    "form_submit": 15,
+    "call": 10,
+    "web_visit": 3,
+    "email_open": 2
+  },
+  "sql_score": 60,
+  "mql_score": 30,
+  "score_window_days": 90,
+  "renewal_window_days": 90,
+  "onboarding_days": 90,
+  "dormant_days": 180,
+  "enterprise_company_size": 500,
+  "enterprise_deal_amount": 50000
+}

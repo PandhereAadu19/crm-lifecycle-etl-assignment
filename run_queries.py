@@ -3,9 +3,12 @@ from pathlib import Path
 
 from src.transform import TODAY
 
+from src.rules import CONFIG
+
 import pandas as pd
 
 sql = Path("sql/analytics.sql").read_text().replace("2026-11-16", str(TODAY.date()))
+sql = sql.replace("+90 days", f"+{CONFIG['renewal_window_days']} days")
 queries = [q.strip() for q in sql.split(";") if q.strip()]
 output = ["# Query results"]
 

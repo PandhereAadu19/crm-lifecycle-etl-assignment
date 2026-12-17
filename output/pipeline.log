@@ -36,3 +36,23 @@
 2026-12-17 10:49:57,928 INFO queue Account Management=15
 2026-12-17 10:49:57,928 INFO queue Renewals=9
 2026-12-17 10:49:57,928 INFO queue Service=7
+2026-12-17 15:07:30,382 INFO leads: in=259 out=240
+2026-12-17 15:07:30,382 INFO activities: in=963 out=942
+2026-12-17 15:07:30,382 INFO opportunities: in=99 out=99
+2026-12-17 15:07:30,382 INFO orders: in=68 out=66
+2026-12-17 15:07:30,382 INFO tickets: in=82 out=81
+2026-12-17 15:07:30,382 INFO routed=240 rejected=43
+2026-12-17 15:07:30,382 INFO loaded leads=240
+2026-12-17 15:07:30,382 INFO loaded activities=942
+2026-12-17 15:07:30,382 INFO loaded opportunities=99
+2026-12-17 15:07:30,382 INFO loaded orders=66
+2026-12-17 15:07:30,382 INFO loaded tickets=81
+2026-12-17 15:07:30,382 INFO queue Marketing Nurture=88
+2026-12-17 15:07:30,382 INFO queue Inside Sales=43
+2026-12-17 15:07:30,382 INFO queue Reactivation=27
+2026-12-17 15:07:30,382 INFO queue Enterprise Sales=20
+2026-12-17 15:07:30,382 INFO queue Customer Success=16
+2026-12-17 15:07:30,382 INFO queue Win-back=15
+2026-12-17 15:07:30,382 INFO queue Account Management=15
+2026-12-17 15:07:30,382 INFO queue Renewals=9
+2026-12-17 15:07:30,382 INFO queue Service=7

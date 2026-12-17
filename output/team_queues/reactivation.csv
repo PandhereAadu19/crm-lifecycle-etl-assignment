@@ -1,28 +1,28 @@
 lead_id,first_name,last_name,email,phone,company,stage,priority,score,reason
 L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,,Orbit Logistics 34,Lost,P4,5,Lost or disqualified
 L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,Lost,P4,5,Lost or disqualified
-L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,Dormant,P4,0,No activity in 180 days
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,Dormant,P4,0,Old lead with no recent activity
 L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,Lost,P4,0,Lost or disqualified
 L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,919816095815,Zen Works 68,Lost,P4,0,Lost or disqualified
-L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,Dormant,P4,0,No activity in 180 days
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,Dormant,P4,0,Old lead with no recent activity
 L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,8995559835,Cedar Works 49,Lost,P4,0,Lost or disqualified
 L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,Lost,P4,0,Lost or disqualified
-L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,Dormant,P4,0,No activity in 180 days
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,Dormant,P4,0,Old lead with no recent activity
 L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,2455551201,North Retail 95,Lost,P4,0,Lost or disqualified
 L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,919883774469,North Logistics 51,Lost,P4,0,Lost or disqualified
 L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,919865938669,Blue Logistics 89,Lost,P4,0,Lost or disqualified
-L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,919814809280,Blue Health 52,Dormant,P4,0,No activity in 180 days
-L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,919816232730,Apex Foods 61,Dormant,P4,0,No activity in 180 days
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,919814809280,Blue Health 52,Dormant,P4,0,Old lead with no recent activity
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,919816232730,Apex Foods 61,Dormant,P4,0,Old lead with no recent activity
 L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,,Pioneer Studio 54,Lost,P4,0,Lost or disqualified
-L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,3835558433,Cedar Foods 42,Dormant,P4,0,No activity in 180 days
-L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,7485551306,Nova Mobility 93,Dormant,P4,0,No activity in 180 days
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,3835558433,Cedar Foods 42,Dormant,P4,0,Old lead with no recent activity
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,7485551306,Nova Mobility 93,Dormant,P4,0,Old lead with no recent activity
 L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,,Nova Finance 35,Lost,P4,0,Lost or disqualified
 L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,9255553514,Bright Studio 37,Lost,P4,0,Lost or disqualified
 L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,919890956358,Cedar Retail 63,Lost,P4,0,Lost or disqualified
-L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,Dormant,P4,0,No activity in 180 days
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,Dormant,P4,0,Old lead with no recent activity
 L0210,Emma,Brown,emma.brown@north-works-87.example.com,919834064874,North Works 87,Lost,P4,0,Lost or disqualified
 L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,,Zen Finance 35,Lost,P4,0,Lost or disqualified
 L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,919892466364,Orbit Systems 82,Lost,P4,0,Lost or disqualified
 L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,Lost,P4,0,Lost or disqualified
 L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,,Zen Systems 44,Lost,P4,0,Lost or disqualified
-L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,Dormant,P4,0,No activity in 180 days
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,Dormant,P4,0,Old lead with no recent activity

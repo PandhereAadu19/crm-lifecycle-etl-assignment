@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.rules import decide
+from src.rules import CONFIG, decide
 from src.transform import TODAY
 
 LEAD = {"company_size": 50, "lead_status": "New", "created_date": TODAY}
@@ -43,3 +43,7 @@ def test_score_thresholds():
 def test_old_silent_lead_is_dormant():
     old = {**LEAD, "created_date": day(-200)}
     assert run(lead=old)[0] == "Dormant"
+    
+def test_sql_threshold_comes_from_config(monkeypatch):
+    monkeypatch.setitem(CONFIG, "sql_score", 70)
+    assert run(score=65)[0] == "MQL"
