@@ -26,3 +26,8 @@ Future close dates and contract end dates are expected, so they are kept.
 - Rules in a config file
 - Daily stage history
 - Stop the run automatically when quality checks fail
+
+## Other assumptions
+- Duplicates are matched by email only. The earliest record's details are kept, even if a later one is more complete.
+- "Open ticket" includes Open, Pending and Escalated.
+- "SQL or better" means SQL, Opportunity or any customer.

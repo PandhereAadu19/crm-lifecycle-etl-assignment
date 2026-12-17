@@ -30,3 +30,11 @@ Actions showing stronger buying intent get more points.
 1. Renewal window is 90 days. How early does the Renewals team start?
 2. Enterprise means 500+ employees or a 50,000+ deal. What is your cut-off?
 3. Unresolved means Open, Pending or Escalated. Does Pending block sales outreach?
+
+## Why each team owns its stage
+- Service: fixes problems before any selling.
+- Win-back, Renewals: protect lost or expiring revenue.
+- Customer Success, Account Management: support new and existing customers.
+- Enterprise, Inside Sales: close bigger and smaller deals.
+- Marketing Nurture: warms up leads not ready for sales.
+- Reactivation: retries lost or silent leads.

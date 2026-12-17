@@ -2,6 +2,8 @@
 Cleans CRM extracts, assigns each lead a lifecycle stage and team, and creates team work queues. "Today" is fixed at 2026-11-16.
 
 ## Run
+Requires Python 3.9 or newer.
+
 ```
 python -m venv .venv
 .venv\Scripts\activate

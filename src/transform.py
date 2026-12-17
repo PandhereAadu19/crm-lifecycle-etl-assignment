@@ -48,6 +48,8 @@ def transform(data):
     leads = data["leads"].copy()
     leads["email"] = leads["email"].map(clean_email)
     leads["phone"] = leads["phone"].map(clean_phone)
+    for column in ["first_name", "last_name"]:
+        leads[column] = leads[column].str.strip().str.title()
     leads["country"] = leads["country"].map(
         lambda v: COUNTRIES.get(v.strip().lower(), "Unknown"))
     leads["lead_status"] = leads["lead_status"].str.strip().str.title()
