@@ -11,6 +11,8 @@ python run_queries.py
 python -m pytest -q
 ```
 
+To use another date (PowerShell): `$env:RUN_DATE="2026-12-01"` before running.
+
 ## Structure
 - `src/`: extract, transform, rules, load
 - `output/`: team queues, rejects, log, database

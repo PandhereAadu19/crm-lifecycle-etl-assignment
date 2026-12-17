@@ -1,9 +1,11 @@
 import sqlite3
 from pathlib import Path
 
+from src.transform import TODAY
+
 import pandas as pd
 
-sql = Path("sql/analytics.sql").read_text()
+sql = Path("sql/analytics.sql").read_text().replace("2026-11-16", str(TODAY.date()))
 queries = [q.strip() for q in sql.split(";") if q.strip()]
 output = ["# Query results"]
 

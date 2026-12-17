@@ -1,11 +1,13 @@
 import re
 from datetime import datetime
 
+import os
+
 import pandas as pd
 
 from src.extract import extract
 
-TODAY = pd.Timestamp("2026-11-16")
+TODAY = pd.Timestamp(os.getenv("RUN_DATE", "2026-11-16"))
 COUNTRIES = {"in": "India", "india": "India", "us": "United States",
              "usa": "United States", "united states": "United States",
              "uk": "United Kingdom", "united kingdom": "United Kingdom",
