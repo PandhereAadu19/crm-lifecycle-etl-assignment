@@ -1,5 +1,5 @@
 # CRM Lifecycle ETL
-Cleans CRM extracts, assigns each lead a lifecycle stage and team, and creates team work queues. "Today" is fixed at 2026-11-16.
+Cleans CRM extracts, assigns each lead a lifecycle stage and team, and creates team work queues. "Today" defaults to 2026-11-16.
 
 ## Run
 Requires Python 3.9 or newer.
@@ -22,9 +22,14 @@ To use another date (PowerShell): `$env:RUN_DATE="2026-12-01"` before running.
 - `sql/`: analytics queries and results
 - `docs/`: lifecycle design and decisions
 
-## Nightly production run
-- Schedule `python main.py` with cron or Task Scheduler and alert on failure.
-- Flag a bad run if an input is empty, row counts change sharply, rejects rise above the usual level or one team's queue suddenly grows.
+## Nightly production run (plan, not built)
+- Run `python main.py` automatically every night using Task Scheduler or cron.
+- Send an alert if the program fails.
+- Check the results before teams use them. Something may be wrong if:
+  - an input file is empty
+  - there are far fewer or more rows than usual
+  - many more rows are rejected than usual
+  - one team suddenly gets far more leads
 
 ## Rule changes
 Rule values are in `config/rules.json`. Change a value (for example, `sql_score` from 60 to 70), raise `version` and rerun. Each routed lead records the version.
